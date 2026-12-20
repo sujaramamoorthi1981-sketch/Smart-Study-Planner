@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Smart-Study-Planner/static/css/main.15034d58.css",
+    "main.js": "/Smart-Study-Planner/static/js/main.1970929f.js",
+    "index.html": "/Smart-Study-Planner/index.html",
+    "main.15034d58.css.map": "/Smart-Study-Planner/static/css/main.15034d58.css.map",
+    "main.1970929f.js.map": "/Smart-Study-Planner/static/js/main.1970929f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.15034d58.css",
+    "static/js/main.1970929f.js"
+  ]
+}
